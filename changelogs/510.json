@@ -1,0 +1,28 @@
+{
+  "version": 510,
+  "timestamp": "2026-11-30T01:56:54Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1468580104,
+    "mac_arm64_bytes": 2565575936
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [
+      {
+        "name": "bat",
+        "from": "0.26.1",
+        "to": "0.27.0"
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "nixpkgs": {
+      "from_rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+      "to_rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "commit_count": 1032
+    }
+  },
+  "manual_commits": []
+}

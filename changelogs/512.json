@@ -1,0 +1,38 @@
+{
+  "version": 512,
+  "timestamp": "2026-12-02T16:23:51Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1469280056,
+    "mac_arm64_bytes": 2566441200
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [
+      {
+        "name": "uv",
+        "from": "0.13.9",
+        "to": "0.13.10"
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "home-manager": {
+      "from_rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
+      "to_rev": "f50c9da029f0f2329fafc4425ee50d6c91d3165a",
+      "commit_count": 6
+    },
+    "nixpkgs": {
+      "from_rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "to_rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "commit_count": 1486
+    },
+    "nixvim": {
+      "from_rev": "b67578f451bd779e79ec42f8153a403421a4b266",
+      "to_rev": "7d41d2cb455a3f1426e36339832b032731ef7d8b",
+      "commit_count": 8
+    }
+  },
+  "manual_commits": []
+}

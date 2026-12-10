@@ -1,0 +1,83 @@
+{
+  "version": 519,
+  "timestamp": "2026-12-10T08:56:14Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1470927744,
+    "mac_arm64_bytes": 2568946520
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [
+      {
+        "name": "neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "neovim-unwrapped",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "prettier",
+        "from": "3.9.10",
+        "to": "3.10.1"
+      },
+      {
+        "name": "shfmt",
+        "from": "3.14.1",
+        "to": "3.15.0"
+      },
+      {
+        "name": "tree-sitter-c-neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "tree-sitter-lua-neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "tree-sitter-markdown-neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "tree-sitter-markdown_inline-neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "tree-sitter-query-neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "tree-sitter-vim-neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      },
+      {
+        "name": "tree-sitter-vimdoc-neovim",
+        "from": "0.12.6",
+        "to": "0.12.7"
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "nix-darwin": {
+      "from_rev": "47d60cdb05938286ffaa99a5a8bdb88fff23b983",
+      "to_rev": "6aeca6d08f214472307be8f701f398307e2d0567",
+      "commit_count": 0
+    },
+    "nixpkgs": {
+      "from_rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "to_rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "commit_count": 3353
+    }
+  },
+  "manual_commits": []
+}

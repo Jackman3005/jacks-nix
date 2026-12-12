@@ -1,0 +1,43 @@
+{
+  "version": 520,
+  "timestamp": "2026-12-12T10:33:36Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1469199872,
+    "mac_arm64_bytes": 2564337944
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [
+      {
+        "name": "zellij",
+        "from": "0.46.0",
+        "to": "0.46.1"
+      },
+      {
+        "name": "zellij-unwrapped",
+        "from": "0.46.0",
+        "to": "0.46.1"
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "home-manager": {
+      "from_rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+      "to_rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
+      "commit_count": 4
+    },
+    "nix-darwin": {
+      "from_rev": "6aeca6d08f214472307be8f701f398307e2d0567",
+      "to_rev": "7204741c725648d4b954553c856139a7569a379f",
+      "commit_count": 0
+    },
+    "nixpkgs": {
+      "from_rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "to_rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "commit_count": 2331
+    }
+  },
+  "manual_commits": []
+}

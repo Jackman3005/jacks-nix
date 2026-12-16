@@ -1,0 +1,168 @@
+{
+  "version": 522,
+  "timestamp": "2026-12-16T09:19:11Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1471963632,
+    "mac_arm64_bytes": 2566792168
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [
+      {
+        "name": "ada",
+        "from": "4.0.0",
+        "to": "4.1.1"
+      },
+      {
+        "name": "aws-lc",
+        "from": "5.14.0",
+        "to": "5.15.0"
+      },
+      {
+        "name": "expat",
+        "from": "2.10.0",
+        "to": "2.11.0"
+      },
+      {
+        "name": "fmt",
+        "from": "12.2.0",
+        "to": "12.2.1"
+      },
+      {
+        "name": "glibc",
+        "from": "2.44-57",
+        "to": "2.44-79"
+      },
+      {
+        "name": "glibc-locales",
+        "from": "2.44-57",
+        "to": "2.44-79"
+      },
+      {
+        "name": "gnutls",
+        "from": "3.8.13",
+        "to": "3.8.14"
+      },
+      {
+        "name": "hdrhistogram_c",
+        "from": "0.11.10",
+        "to": "0.12.1"
+      },
+      {
+        "name": "libffi",
+        "from": "3.8.0",
+        "to": "3.8.1"
+      },
+      {
+        "name": "libseccomp",
+        "from": "2.6.1-lib",
+        "to": "2.6.2-lib"
+      },
+      {
+        "name": "linux-pam",
+        "from": "1.7.2",
+        "to": "1.7.3"
+      },
+      {
+        "name": "lua-language-server",
+        "from": "3.19.2",
+        "to": "3.19.4"
+      },
+      {
+        "name": "nbytes",
+        "from": "0.1.4",
+        "to": "0.1.5"
+      },
+      {
+        "name": "neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "neovim-unwrapped",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "s2n-tls",
+        "from": "1.7.12",
+        "to": "1.7.14"
+      },
+      {
+        "name": "sqlite",
+        "from": "3.54.0",
+        "to": "3.54.1"
+      },
+      {
+        "name": "starship",
+        "from": "1.27.0",
+        "to": "1.28.0"
+      },
+      {
+        "name": "tree-sitter-c-neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "tree-sitter-lua-neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "tree-sitter-markdown-neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "tree-sitter-markdown_inline-neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "tree-sitter-query-neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "tree-sitter-vim-neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "tree-sitter-vimdoc-neovim",
+        "from": "0.12.7",
+        "to": "0.13.0"
+      },
+      {
+        "name": "uv",
+        "from": "0.13.10",
+        "to": "0.13.13"
+      }
+    ],
+    "added": [
+      {
+        "name": "tree-sitter-diff-neovim",
+        "version": "0.13.0"
+      }
+    ],
+    "removed": []
+  },
+  "inputs_changed": {
+    "home-manager": {
+      "from_rev": "e07373d2912055ee814b53067971ab098ac153d6",
+      "to_rev": "14c7e02fed7854dc7b5deb2c146e0baa529cbc77",
+      "commit_count": 5
+    },
+    "nix-darwin": {
+      "from_rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
+      "to_rev": "ae70586711ad0be3f5a17b542809c9bc190f207a",
+      "commit_count": 0
+    },
+    "nixpkgs": {
+      "from_rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "to_rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+      "commit_count": 2766
+    }
+  },
+  "manual_commits": []
+}

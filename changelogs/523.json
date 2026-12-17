@@ -1,0 +1,38 @@
+{
+  "version": 523,
+  "timestamp": "2026-12-17T01:36:18Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1471908592,
+    "mac_arm64_bytes": 2568107424
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [
+      {
+        "name": "boost",
+        "from": "1.89.0",
+        "to": "1.93.0"
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "home-manager": {
+      "from_rev": "14c7e02fed7854dc7b5deb2c146e0baa529cbc77",
+      "to_rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+      "commit_count": 0
+    },
+    "nix-darwin": {
+      "from_rev": "ae70586711ad0be3f5a17b542809c9bc190f207a",
+      "to_rev": "6243c96409db44b509eb82bd0fefb04944c30bea",
+      "commit_count": 0
+    },
+    "nixpkgs": {
+      "from_rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+      "to_rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+      "commit_count": 0
+    }
+  },
+  "manual_commits": []
+}

@@ -1,0 +1,22 @@
+{
+  "version": 524,
+  "timestamp": "2026-12-17T23:35:00Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1471908592,
+    "mac_arm64_bytes": 2568198184
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "nixpkgs": {
+      "from_rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+      "to_rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "commit_count": 743
+    }
+  },
+  "manual_commits": []
+}

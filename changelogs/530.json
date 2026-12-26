@@ -1,0 +1,22 @@
+{
+  "version": 530,
+  "timestamp": "2026-12-26T23:32:47Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1576903696,
+    "mac_arm64_bytes": 2758970072
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "home-manager": {
+      "from_rev": "46141248e1f027240150fe3c140c25ec66523efa",
+      "to_rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
+      "commit_count": 5
+    }
+  },
+  "manual_commits": []
+}

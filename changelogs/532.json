@@ -1,0 +1,33 @@
+{
+  "version": 532,
+  "timestamp": "2026-12-31T01:08:39Z",
+  "closure_sizes": {
+    "linux_x64_bytes": 1575218632,
+    "mac_arm64_bytes": 2759004632
+  },
+  "package_changes": {
+    "nvd_available": true,
+    "upgraded": [
+      {
+        "name": "libcpuid",
+        "from": "0.8.1",
+        "to": "0.8.2"
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  "inputs_changed": {
+    "home-manager": {
+      "from_rev": "20766afc95ef131102f8711d0f8f3b36afcb716d",
+      "to_rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
+      "commit_count": 3
+    },
+    "nixpkgs": {
+      "from_rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+      "to_rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+      "commit_count": 1411
+    }
+  },
+  "manual_commits": []
+}
